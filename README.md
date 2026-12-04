@@ -56,7 +56,7 @@ ATM1 (5001) ──▶ ATM2 (5002) ──▶ ATM3 (5003) ──▶ ATM4 (5004)
 In qualsiasi momento è possibile accodare una transazione su qualunque ATM digitando:
 * **`d <importo>`** — Accoda un deposito (es. `d 100`)
 * **`p <importo>`** — Accoda un prelievo (es. `p 200`)
-* **Tasti rapidi:**
+* **Comandi da tastiera rapidi:**
   * **`1`** → Deposito di `100€`
   * **`2`** → Prelievo di `200€`
   * **`5`** → Prelievo di `500€`
