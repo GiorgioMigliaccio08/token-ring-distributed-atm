@@ -66,7 +66,7 @@ In qualsiasi momento è possibile accodare una transazione su qualunque ATM digi
 
 ## 4. Video Dimostrativo
 Il video della simulazione completa su 4 terminali affiancati è disponibile in questo repository nel file:
-* **  ** *
+* ** https://drive.google.com/file/d/1bKyeftzkSLrIMgkFb4uRBVjMukYRLMhP/view?usp=sharing ** *
 
 Nel video vengono mostrati in sequenza:
 1. **Circolazione a vuoto:** Avvio dei 4 nodi e giro completo del token (`ATM1 → ATM2 → ATM3 → ATM4 → ATM1`) con saldo invariato a `1000€`.
